@@ -12,8 +12,8 @@
 
   <h2 style="color: #ffffff; text-align: left;">👥 Core Team</h2>
   <ul style="text-align: left; line-height: 1.8; color: #c9d1d9; list-style-type: square;">
-    <li><a href="[https://github.com/tejrohitparuchuri](https://github.com/tejrohitparuchuri)" style="color: #ffa657; font-weight: bold; text-decoration: none; border: none;color:"orange">TEJ ROHIT PARUCHURI</a></li>
-    <li><a href="[https://github.com/24eg105r65-glitch](https://github.com/24eg105r65-glitch)" style="color: #ffa657; font-weight: bold; text-decoration: none; border: none;">Adabala Pushkaran</a></li>
+    <li><a href="https://github.com/tejrohitparuchuri" style="color: #ffa657; font-weight: bold; text-decoration: none; border: none;color:"orange">TEJ ROHIT PARUCHURI</a></li>
+    <li><a href="https://github.com/24eg105r65-glitch" style="color: #ffa657; font-weight: bold; text-decoration: none; border: none;">Adabala Pushkaran</a></li>
     <li><span style="color: #ffa657; font-weight: bold;">Nithish Ganji</span></li>
   </ul>
 
